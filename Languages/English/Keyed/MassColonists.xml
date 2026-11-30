@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MassColonists_DialogTitle>Mass spawn colonists</MassColonists_DialogTitle>
+  <MassColonists_DialogHint>All are baseliners. After confirming, click where they should appear.</MassColonists_DialogHint>
+  <MassColonists_Count>How many</MassColonists_Count>
+  <MassColonists_Nickname>Nickname</MassColonists_Nickname>
+  <MassColonists_Numbered>Add a number to each nickname</MassColonists_Numbered>
+  <MassColonists_PreviewRandom>Leave the nickname empty to keep their generated names.</MassColonists_PreviewRandom>
+  <MassColonists_PreviewSame>Nickname: {0}</MassColonists_PreviewSame>
+  <MassColonists_PreviewRange>Nicknames: {0} to {1}</MassColonists_PreviewRange>
+  <MassColonists_Hostility>When attacked</MassColonists_Hostility>
+  <MassColonists_HostilityDefault>Leave default</MassColonists_HostilityDefault>
+  <MassColonists_SelfTend>Allow self-tending (only colonists who can do doctor work)</MassColonists_SelfTend>
+  <MassColonists_Confirm>Choose location</MassColonists_Confirm>
+  <MassColonists_ToolLabel>Spawn {0} baseliner colonists</MassColonists_ToolLabel>
+  <MassColonists_Spawned>{0} baseliner colonists have arrived.</MassColonists_Spawned>
+  <MassColonists_NoRoom>Could not find room for {0} of the colonists.</MassColonists_NoRoom>
+</LanguageData>

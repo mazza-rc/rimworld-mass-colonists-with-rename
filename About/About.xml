@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Mass Colonists with Rename</name>
+  <author>Maz</author>
+  <packageId>maz.masscolonistswithrename</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <incompatibleWith>
+    <li>maz.masscolonists</li>
+  </incompatibleWith>
+  <description>Spawn any number of baseliner colonists at once, all with the nickname you choose.
+
+Enable dev mode, open the debug actions menu, and under "Pawns" choose "Mass spawn colonists...". Enter how many you want and an optional nickname, then click on the map where they should appear.
+
+Tick "Add a number" to number them (Grunt1, Grunt2, ...). Numbering continues from your colony's highest existing number, so a second batch picks up where the first left off (spawn Grunt1 to Grunt200, and the next batch starts at Grunt201).
+
+You can also set how they respond when attacked (attack, flee or ignore) and allow self-tending for the whole batch.
+
+Large batches (a few hundred colonists) can freeze the game for a few seconds while they're generated. This is normal.
+
+Replaces Mass Colonists; don't load both.
+
+No Harmony required. Safe to add to or remove from existing saves.</description>
+</ModMetaData>
